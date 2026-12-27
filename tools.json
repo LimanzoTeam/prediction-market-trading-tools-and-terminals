@@ -6140,5 +6140,26 @@
    "https://usehyperodds.com/pricing",
    "https://www.npmjs.com/package/@hyperodds/mcp"
   ]
+ },
+ {
+  "name": "BABA Polymarket Indicators",
+  "url": "https://bababtc.com/",
+  "category": "Analytics & Whale Tracking",
+  "description": "Web dashboard with six indicators for 5 and 15 minute Bitcoin, Ethereum and Solana markets. Shows live price, price to beat, quotes, order flow and UP or DOWN signals.",
+  "venues": [
+   "Polymarket"
+  ],
+  "executes_trades": false,
+  "pricing": "$49.99/mo per coin, $99.99/mo for all three, 24-hour passes from $14.99",
+  "open_source": false,
+  "github": null,
+  "backers": null,
+  "status": "live",
+  "status_note": "Homepage and pricing page loaded 2026-12-27; sitemap lists pages updated 2026-12-27.",
+  "last_verified": "2026-12-27",
+  "sources": [
+   "https://bababtc.com/",
+   "https://bababtc.com/pricing"
+  ]
  }
 ]
